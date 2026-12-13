@@ -18,7 +18,7 @@
 <div>
     <p>We are group of energetic young people (hopefully)</p>
     <div class="team">
-        {{ range .Site.Data.team.team }}
+        {{ range hugo.Data.team.team }}
         <div class="member">
             <h4>{{ .name }}</h4>
             {{- if isset . "major" }}
@@ -63,7 +63,7 @@
 
     <h2>Alumni 🧓🏼</h2>
     <div class="team">
-        {{ range .Site.Data.alumni.team }}
+        {{ range hugo.Data.alumni.team }}
         <div class="member">
             <h4>{{ .name }}</h4>
             {{- if isset . "major" }}

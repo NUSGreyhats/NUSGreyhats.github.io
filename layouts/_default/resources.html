@@ -17,7 +17,7 @@
 
 <div>
     <p>Our own content! 😎</p>
-{{ range .Site.Data.resources.resources }}
+{{ range hugo.Data.resources.resources }}
     <h2 class="resources-name">{{ .name | markdownify }}</h2>
     <p class="resources-desc">{{ .desc | markdownify }}</p>
     <div class="resources">

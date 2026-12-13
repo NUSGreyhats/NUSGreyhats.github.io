@@ -73,7 +73,7 @@ params:
     homeInfoParams:
         Title: "NUS Greyhats"
         Content: >
-          We are an **information security interest group** based in the National University of Singapore.<br/>
+          We are an **information security interest group** based in the National University of Singapore.
 
           - We [play](https://ctftime.org/team/16740/) CTFs and organize weekly meetups we call [Security Wednesdays](https://www.youtube.com/playlist?list=PLceyrQSWkM_cRCohq7hH8CJoYi95FTk9P)!
 
